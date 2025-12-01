@@ -22,7 +22,7 @@ const AuthorPortfolio = () => {
             <div className="item">
               <div className="img">
                 <img src={WorkImage1} alt=""/>
-                <a href="/bodega-project" className="link"></a>
+                <a href="/bodega-project" target="_blank" className="link"></a>
               </div>
               <div className="cont d-flex align-items-center">
                 <div>
@@ -55,7 +55,7 @@ const AuthorPortfolio = () => {
             <div className="item">
               <div className="img">
                 <img src={WorkImage3} alt=""/>
-                <a href="/casino-project" className="link"></a>
+                <a href="/casino-project" target="_blank" className="link"></a>
               </div>
               <div className="cont d-flex align-items-center">
                 <div>
@@ -88,7 +88,7 @@ const AuthorPortfolio = () => {
             <div className="item">
               <div className="img">
                 <img src={WorkImage3} alt=""/>
-                <a href="/pwa-project" className="link"></a>
+                <a href="/pwa-project" target="_blank" className="link"></a>
               </div>
               <div className="cont d-flex align-items-center">
                 <div>

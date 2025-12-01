@@ -39,14 +39,8 @@ const AuthorProfileMenuComponent = () => {
               <h4 className="fw-500">Hi, I'm Alexis Arancibia</h4>
             </div>
             <div className="social mt-20">
-              <a href="#0" className="icon">
+              <a href="https://www.linkedin.com/in/alexis-joel-arancibia-sanchez/" target="_blank" className="icon">
                 <i className="fab fa-linkedin-in"></i>
-              </a>
-              <a href="#0" className="icon">
-                <i className="fab fa-behance"></i>
-              </a>
-              <a href="#0" className="icon">
-                <i className="fab fa-dribbble"></i>
               </a>
             </div>
           </div>
@@ -54,8 +48,8 @@ const AuthorProfileMenuComponent = () => {
             <a href="#0" className="inf-butn" data-scroll-nav="4">
               <span>Contact Us</span>
             </a>
-            <a href="#0" className="inf-butn">
-              <span>Dwonload CV</span>
+            <a href="https://arancibia.b-cdn.net/resources/AlexisArancibia-en.pdf" target="_blank"  className="inf-butn">
+              <span>Download CV</span>
             </a>
           </div>
         </div>
